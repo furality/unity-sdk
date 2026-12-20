@@ -59,10 +59,10 @@ namespace Furality.SDK.Editor.Pages
                 EditorGUILayout.LabelField(cachedProfile.GetLevel().ToString(), centerStyle);
                 EditorGUILayout.EndHorizontal();
                     
-                EditorGUILayout.BeginHorizontal(_guiStyle);
+                /*EditorGUILayout.BeginHorizontal(_guiStyle);
                 EditorGUILayout.LabelField("Patreon: ", centerStyle, GUILayout.Width(100));
                 EditorGUILayout.LabelField(cachedProfile.patreon.GetTier().ToString(), centerStyle);
-                EditorGUILayout.EndHorizontal();
+                EditorGUILayout.EndHorizontal();*/
 
                 EditorGUILayout.Space();
 

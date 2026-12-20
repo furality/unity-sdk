@@ -60,6 +60,7 @@ namespace Furality.SDK.Editor.External.FoxApi
             using (var client = new HttpClient())
             {
                 client.DefaultRequestHeaders.Authorization = new AuthenticationHeaderValue("Bearer", _authToken);
+                client.DefaultRequestHeaders.Add("User-Agent", "FAM/6.7");
                 var response = await client.GetAsync(BaseUrl + endpoint);
 
                 if (!response.IsSuccessStatusCode)
